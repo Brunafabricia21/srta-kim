@@ -9,7 +9,7 @@ const FALLBACK_IMG =
   "https://pub-b6cfe24573fe4c62af2ba7a8ed6c5d4b.r2.dev/image/0459a14e-a76a-4c99-9d88-a82007af94a1-1786906435687-photorealistic-interior-of-a-cozy-modern.png";
 
 export function Hero() {
-  const [imgSrc, setImgSrc] = useState(HERO_IMG);
+  const [imgSrc, setImgSrc] = useState('/srta-kim/restaurante.png');
 
   return (
     <section className="relative overflow-hidden pt-28 pb-20 sm:pt-32">
@@ -114,7 +114,7 @@ export function Hero() {
               className="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-[#c82333]/40 to-[#e8a838]/30 blur-2xl"
             />
             <img
-              src="/restaurante.png"
+              src={imgSrc}
               onError={() => imgSrc !== FALLBACK_IMG && setImgSrc(FALLBACK_IMG)}
               alt="Ambiente imersivo do restaurante Srta. Kim com iluminação neon coreana"
               width={880}
