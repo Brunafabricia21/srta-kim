@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
+  output: "export",
+  basePath: "/srta-kim",
+  images: {
+    unoptimized: true,
+  },
   devIndicators: false,
   eslint: {
     ignoreDuringBuilds: true,
